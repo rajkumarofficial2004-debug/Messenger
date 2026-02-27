@@ -3,8 +3,8 @@ import { View, Text, TextInput, TouchableOpacity, StyleSheet, ActivityIndicator,
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-// In a real app, use environment variables. Replace with your actual backend IP if testing on real device
-const API_URL = 'http://10.0.2.2:5000/api/auth'; // 10.0.2.2 is localhost for Android Emulator
+// In a real app, use environment variables. 
+const API_URL = 'https://backend-nine-blush-88.vercel.app/api/auth';
 
 export default function LoginScreen({ navigation }) {
     const [phone, setPhone] = useState('');

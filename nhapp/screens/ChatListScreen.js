@@ -3,7 +3,7 @@ import { View, Text, FlatList, TouchableOpacity, StyleSheet, ActivityIndicator }
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const API_URL = 'http://10.0.2.2:5000/api/auth';
+const API_URL = 'https://backend-nine-blush-88.vercel.app/api/auth';
 
 export default function ChatListScreen({ navigation }) {
     const [users, setUsers] = useState([]);
